@@ -1,4 +1,7 @@
-# RESUMO - Estudo dos Padrões de Projeto (PT-BR)
+Bernardo Stocco Kruschewsky Whehaibe 22000390  
+Ricardo Andrade da Silva 23015945
+
+9# RESUMO - Estudo dos Padrões de Projeto (PT-BR)
 
 Este documento resume o estudo e a aplicação dos padrões de projeto usados no projeto *Finart Services Market*:
 **Factory Method**, **Strategy**, **Observer** e **Decorator**. Cada padrão contém: descrição, problema que resolve, justificativa prática no projeto, benefícios e exemplo sintetizado.
