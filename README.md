@@ -1,3 +1,6 @@
+#Bernardo Stocco Kruschewsky Whehaibe 22000390
+#Ricardo Andrade da Silva 23015945
+
 # Finart Services Market
 
 Marketplace de serviços autônomos (projeto de estudo) que ilustra a aplicação de padrões de projeto: **Factory Method**, **Strategy**, **Observer** e **Decorator**.
